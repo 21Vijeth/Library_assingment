@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Fantastic Mr. Fox",
+        "author": "Roald Dahl",
+        "isbn": "9780140328721",
+        "category": "Animals"
+    },
+    {
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "isbn": "9780743273565",
+        "category": "Fiction"
+    },
+    {
+        "title": "Nineteen Eighty-Four",
+        "author": "George Orwell",
+        "isbn": "9780451524935",
+        "category": "futurology"
+    }
+]
